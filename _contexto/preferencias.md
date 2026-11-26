@@ -26,3 +26,6 @@ Raciocínio progressivo. O objetivo de cada resposta é ajudar a tomar decisões
 - Acionadores/tags/configurações: um bloco por item, campo por campo na ordem da tela, condições em tabela Variável | Operador | Valor
 - Nada de valor técnico sem explicação (ex: regex `.*`); preferir condição que se lê direto
 - Nome que não foi confirmado por print/tela: sinalizar como "a confirmar" em vez de afirmar
+
+## Mensagem pronta do lead (anúncios de mensagem)
+- A mensagem pré-preenchida que o interessado envia ao clicar no anúncio tem no máximo 80 caracteres (contando espaços), pra qualquer cliente. Contar antes de entregar
